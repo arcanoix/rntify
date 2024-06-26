@@ -1,0 +1,241 @@
+
+/*--------EMPIEZA EL FLIP----------*/
+
+  .flip-card-inner {
+   
+    background-color: transparent;
+    width: 400px;
+    margin: 30px auto ;
+    padding: 20px; 
+    position: absolute; 
+    top: 0;
+    left: 0;
+    right: 60px; 
+  }
+
+  .flip-card-toggle,.flip-card-toggle2{
+
+    
+    color: rgb(197, 193, 193);
+    display: inline-block;
+    margin-right: 10px;
+    margin-left: 10px;
+
+
+  }
+  .flip-card-toggle-inac,.flip-card-toggle2-inac{
+
+    
+    color:rgb(197, 193, 193);
+    display: inline-block;
+    cursor: pointer;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 4px;
+    padding:5px 10px 5px 10px;
+    border: 1px solid white;
+
+
+  }
+  .flip-card-toggle-inac:hover,.flip-card-toggle2-inac:hover{
+
+    color:#009970;
+  }
+  
+
+
+
+
+  /*--------ACABA EL FLIP----------*/
+  
+  .form-register {
+    position: absolute;
+    width: 400px;
+    background: #24303c;
+    padding: 30px;
+    margin: 0;
+    margin-top: 100px;
+    border-radius: 15px;
+    font-family: 'calibri';
+    color: white;
+    box-shadow: 7px 13px 37px #000;
+    visibility: hidden;
+    
+  }
+  
+  .form-register h4 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+  .form-login {
+    position: absolute;
+    width: 400px;
+    background: #24303c;
+    padding: 30px;
+    margin: 0;
+    margin-top: 100px;
+    border-radius: 15px;
+    font-family: 'calibri';
+    color: white;
+    box-shadow: 7px 13px 37px #000;
+    
+    visibility: hidden;
+  }
+  
+  .form-login h4 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  
+  .log_Min{
+
+    text-align: center;
+  }
+
+  .log_Min img{
+    width: 70px;
+    height: 40px;
+  }
+  
+  
+  .controls {
+    width: 100%;
+    background: #24303c;
+    padding: 10px;
+    border-radius: 4px;
+    
+    border: 1px solid #009970;
+    font-family: 'monospace';
+    font-size: 18px;
+    color: white;
+  }
+  
+  .form-register p {
+    height: 40px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 40px;
+    padding-bottom: 80px
+  }
+  .form-login p {
+    height: 40px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 40px;
+    padding-bottom: 80px
+  }
+  
+  .form-register a {
+    color: white;
+    text-decoration: none;
+  }
+
+  .form-login a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .form-register a:hover {
+    color: white;
+    text-decoration: underline;
+  }
+  .form-login a:hover {
+    color: white;
+    text-decoration: underline;
+  }
+  
+  .form-register .botons {
+    width: 100%;
+    background: #009970;
+    border: none;
+    padding: 12px;
+    color: white;
+    margin: 16px 0;
+    font-size: 16px;
+    cursor: pointer;
+
+  }
+  .form-login .botons {
+    width: 100%;
+    background: #009970;
+    border: none;
+    padding: 12px;
+    color: white;
+    margin: 16px 0;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  .warnings{
+    width: inherit;
+    text-align: left;
+    font-size: 13px;
+    color:crimson;
+   padding: 10px;
+  }
+  .warnings-valido{
+    width: inherit;
+    text-align: left;
+    font-size: 13px;
+    color:#009970;
+   padding: 10px;
+  }
+  .boton_togle{
+    
+    position: absolute; 
+    top: 2px; 
+    right: 5px;
+    border: none; 
+    background-color: transparent;
+     padding: 0;
+     cursor: pointer;
+  }
+  .boton_togle img{
+
+    width: 38px; 
+    height: 38px;
+    
+
+  }
+
+  .loading {
+    /* Estilos para el div con la clase "loading" */
+    position: fixed; /* Establecemos la posición fija para que se mantenga en la misma posición aunque se desplace la página */
+    top: 50%; /* Colocamos el borde superior del div en el centro vertical de la página */
+    left: 50%; /* Colocamos el borde izquierdo del div en el centro horizontal de la página */
+    transform: translate(-50%, -50%); /* Centramos el div */
+    z-index: 9000; /* Establecemos un índice z alto para que esté por encima del resto de la página */
+    background-color: rgba(0, 0, 0, 0);
+    display: none;
+    padding:100px 100px 200px 100px;
+
+}
+
+.msgCorrecto{
+
+  color:#009970;
+  display: none;
+  cursor: pointer;
+  margin-left: 10px;
+  margin-right: 10px;
+  border-radius: 4px;
+  padding:5px 10px 5px 10px;
+  border: 1px solid white;
+  text-align: center;
+}
+
+
+  /*-------------media querys------------------*/
+
+  @media screen and (max-width: 610px) {
+
+    .form-register{
+      width: 65%;
+    }
+    .form-login {
+      width: 65%;
+    }
+
+  }
+
+ /*  ESTILOS DE LA APP */
