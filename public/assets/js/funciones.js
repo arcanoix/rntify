@@ -1,4 +1,4 @@
-import { flip_card_ext } from "./fli_card.js";
+//import { flip_card_ext } from "./fli_card.js";
 
 
 if(localStorage.getItem("emailBD") && localStorage.getItem("user")){
