@@ -10,18 +10,30 @@ function scrollFunction() {
     }
 }
 
-function callback(entries){
-    console.log("llamando al callback")
+//INICIO DEL SCROLL DE SERVICIOS
+const element = document.querySelectorAll('.hero_figure');
+
+function triggerAnimation(entries){
+    entries.forEach(entry=>{
+        const image =entry.target.querySelector('img');
+
+        image.classList.toggle('unset', entry.isIntersecting)
+
+    })
 }
 const options ={
 
 root:null,
 rootmargin:'0px',
-threshold:0.25//define el umbral que se ve del 0 al 1
+threshold:1//define el umbral que se ve del 0 al 1
 
 }
 
-const observer= new IntersectionObserver(callback, options);
-const element = document.querySelector('.element');
+const observer= new IntersectionObserver(triggerAnimation, options);
 
-observer.observe(element);
+
+element.forEach(image=>{
+   
+    observer.observe(image);
+
+})
