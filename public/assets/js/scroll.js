@@ -12,6 +12,7 @@ function scrollFunction() {
 
 //INICIO DEL SCROLL DE SERVICIOS
 const element = document.querySelectorAll('.hero_figure');
+const textElement = document.querySelectorAll('.hero_texts');
 
 function triggerAnimation(entries){
     entries.forEach(entry=>{
@@ -37,3 +38,5 @@ element.forEach(image=>{
     observer.observe(image);
 
 })
+
+
