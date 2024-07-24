@@ -492,7 +492,7 @@ Code of scrolling
 */
     
 .hero {
-    height: 60vh;
+    height: auto;
     min-height: 100%;
     width: 90%;
     max-width: 1200px;
@@ -501,13 +501,13 @@ Code of scrolling
     overflow: hidden;
     display: flex;
     align-items: center;
+    padding-top: 50px;
     
 }
 
 .hero_texts {
     flex: 1;
     padding: 20px;
-    font-size: 3vh;
     display: block;
 }
 
@@ -573,5 +573,32 @@ Code of scrolling
 
     opacity: var(--opacity);
     transform: var(--transform);
+
+}
+
+@media screen and (max-width: 740px) {
+
+    .hero_img {
+        width: 250px;
+
+    }
+
+}
+
+@media screen and (max-width: 500px) {
+
+    .hero{
+
+        display:inline;
+    }
+
+
+}
+@media screen and (max-width: 300px) {
+
+    .hero_img {
+        width: 150px;
+
+    }
 
 }
