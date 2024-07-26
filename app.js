@@ -1,20 +1,42 @@
 const express = require('express');
-const router = express.Router();
+const bodyParser = require('body-parser');
+require('dotenv').config();
 
-const app =  express();
+const sendEmail = require('./mailer');
 
+const app = express();
+const port = process.env.PORT || 3000;
 
-//Routing
+// Middleware para parsear el cuerpo de la solicitud
+app.use(bodyParser.urlencoded({ extended: true }));
+app.use(bodyParser.json());
+
+// Servir archivos estáticos desde la carpeta 'public'
 app.use(express.static('public'));
 
-app.get('/', (req, res) => {
+// Ruta para manejar la solicitud POST del formulario
+app.post('/submit-form', (req, res) => {
+    const { introducir_nombre, introducir_email, introducir_telefono, introducir_mensaje } = req.body;
 
-    res.render('index')
+    sendEmail(
+        {
+            nombre: introducir_nombre,
+            email: introducir_email,
+            telefono: introducir_telefono,
+            mensaje: introducir_mensaje,
+        },
+        (error, response) => {
+            if (error) {
+                return res.status(500).send('Hubo un error al enviar el mensaje. En app.js');
+            }
+            res.send('Exito, Estamos en la fase final de desarrollo de nuestra plataforma para ofrecerle el mejor servicio posible. Tan pronto como estemos disponibles, le notificaremos a través de su correo electrónico.');
+
+            
+        }
+    );
 });
 
-app.listen(process.env.PORT ||3000, ()=>{
-    
-    console.log("servidor iniciado En el puerto 3000");
-
-
+// Iniciar el servidor
+app.listen(port, () => {
+    console.log(`Servidor iniciado en el puerto ${port}`);
 });

@@ -10,15 +10,35 @@
 
 <body>
 
-    <header>
-        <span id="menuBtn">&#9776; Menú</span>
-        
-        <img src="assets/images/LOGO_RNTIFY(blanco sin fondo).png" alt="Logo de la empresa">
-        <div id="rightDiv">
-            <img id="userIcon" src="assets/images/user.png" alt="User">
-            <button id="contactButton">Contacto</button>
+  <header>
+    <span id="menuBtn">&#9776; Menú</span>
+    
+    <img src="assets/images/LOGO_RNTIFY(blanco sin fondo).png" alt="Logo de la empresa" onclick="window.location.href='index.html';">
+    <div id="rightDiv">
+        <img id="userIcon" src="assets/images/user.png" alt="User">
+        <button id="contactButton" onclick="window.location.href='contacto.html';">Contacto</button>
+        </button>
+    </div>
+</header>
+<!--div para el boton de sesion-->
+
+<div id="data_form" class="form_datos hidden">
+    <span class="close-btn" id="closeForm">&times;</span>
+    <h1>Formulario de Registro</h1>
+    <form id="contact-form">
+        <div class="form-group">
+            <label for="nombre">Nombre <span class="obligatorio">*</span></label>
+            <input type="text" name="introducir_nombre" id="nombre" required placeholder="Escribe tu nombre">
         </div>
-    </header>
+        <div class="form-group">
+            <label for="email">Email <span class="obligatorio">*</span></label>
+            <input type="email" name="introducir_email" id="email" required placeholder="Escribe tu email">
+        </div>
+        <button type="submit" id="enviar">Enviar</button>
+    </form>
+    <div id="response-message" class="hidden"></div>
+
+</div>
     
     <div id="mySidenav" class="sidenav">
         <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
@@ -38,7 +58,7 @@
                     <h3>Escríbenos y en breve los pondremos en contacto contigo</h3>
             
             
-                      <form action="submeter-formulario.php" method="post">       
+                      <form id="contact-form">       
             
                         
                             <p>
@@ -59,20 +79,7 @@
                               <label for="telefone" class="colocar_telefono">Teléfono
                               </label>
                                 <input type="tel" name="introducir_telefono" id="telefono" placeholder="Escribe tu teléfono">
-                            </p>    
-                          
-                            <p>
-                              <label for="website" class="colocar_website">Sitio web
-                              </label>
-                                <input type="url" name="introducir_website" id="website" placeholder="Escribe la URL de tu web">
-                            </p>    
-                          
-                            <p>
-                              <label for="asunto" class="colocar_asunto">Asunto
-                                <span class="obligatorio">*</span>
-                              </label>
-                                <input type="text" name="introducir_asunto" id="assunto" required="obligatorio" placeholder="Escribe un asunto">
-                            </p>    
+                            </p>     
                           
                             <p>
                               <label for="mensaje" class="colocar_mensaje">Mensaje
@@ -90,11 +97,11 @@
                       </form>
                 </div>  
               </div>
-            
+              
             
         </div>
 
-        
+        <div id="response-message" class="hidden"></div>
     </main>
 
     <footer>
@@ -105,6 +112,7 @@
     
 <script src="assets/js/nav-izq.js"></script>
 <script src="assets/js/scroll.js"></script>
+<script src="assets/js/contact.js"></script>
 </body>
 
 </html>

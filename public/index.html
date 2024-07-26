@@ -7,8 +7,6 @@
     <title>Rntify.net || Inquilinos y Propietarios Diamantes</title>
     <link href="assets/css/styles.css" rel="stylesheet">
 
-    <script src="assets/js/funciones.js" type="module"></script>
-    <script src="assets/js/sectionlogin.js" type="module"></script>
     <script>
   
 
@@ -24,14 +22,33 @@
     <header>
         <span id="menuBtn">&#9776; Menú</span>
         
-        <img src="assets/images/LOGO_RNTIFY(blanco sin fondo).png" alt="Logo de la empresa">
+        <img src="assets/images/LOGO_RNTIFY(blanco sin fondo).png" alt="Logo de la empresa" onclick="window.location.href='index.html';">
         <div id="rightDiv">
             <img id="userIcon" src="assets/images/user.png" alt="User">
             <button id="contactButton" onclick="window.location.href='contacto.html';">Contacto</button>
             </button>
         </div>
     </header>
-    
+    <!--div para el boton de sesion-->
+
+    <div id="data_form" class="form_datos hidden">
+        <span class="close-btn" id="closeForm">&times;</span>
+        <h1>Formulario de Registro</h1>
+        <form id="contact-form">
+            <div class="form-group">
+                <label for="nombre">Nombre <span class="obligatorio">*</span></label>
+                <input type="text" name="introducir_nombre" id="nombre" required placeholder="Escribe tu nombre">
+            </div>
+            <div class="form-group">
+                <label for="email">Email <span class="obligatorio">*</span></label>
+                <input type="email" name="introducir_email" id="email" required placeholder="Escribe tu email">
+            </div>
+            <button type="submit" id="enviar">Enviar</button>
+        </form>
+        <div id="response-message" class="hidden"></div>
+
+    </div>
+
     <div id="mySidenav" class="sidenav">
         <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
         <a href="index.html">Inicio</a>
@@ -47,7 +64,13 @@
             </div>
     
             <div id="videoContainer">
+                <!--
                 <iframe  src="https://www.youtube.com/embed/Dg5uM9kKHzs?si=TXEdpKKaO4qDuDFB" title="YouTube video player" frameborder="5" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                -->
+                <video id="myVideo" width="640" height="360" controls poster="assets/images/alquiler_poster.png">
+                    <source src="assets/images/video_rntify.mp4" type="video/mp4">
+                    Tu navegador no soporta la etiqueta de video.
+                </video>
             </div>
 
             <div id="textDivs">
@@ -110,14 +133,9 @@
 
     
 <script src="assets/js/nav-izq.js"></script>
-<script src="assets/js/scroll.js">
-    
-</script>
-><script>  
-    
-
-
-</script>
+<script src="assets/js/scroll.js"></script>
+<script src="assets/js/contact.js"></script>
+<script src="assets/js/video_script.js"></script>
 </body>
 
 </html>

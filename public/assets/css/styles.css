@@ -100,20 +100,23 @@ main {
     padding-top: 50px;
 }
 
-#videoContainer {
+#videoContainer  {
     position: relative;
     width:560px;
     height:315px;
+    border-radius: 15px;
     margin: 50px auto 0;
-    border-radius: 15px; /* Agrega un radio de borde de 15px */
-    box-shadow: 0px 20px 20px rgba(0, 0, 0.5, 0.5); /* Agrega una sombra */
+     /* Agrega un radio de borde de 15px */
+    box-shadow: 0px 30px 30px rgba(0, 0, 0.5, 0.5); /* Agrega una sombra */
 }
-
-#videoContainer iframe {
+#myVideo{
     border-radius: 15px; /* Hereda el radio de borde del contenedor */
     width: 100%; /* Asegura que el iframe ocupe el 100% del contenedor */
-    height: 100%; /* Ajusta la altura según sea necesario */
+    height: 100%;
+    
 }
+
+
 
 
 #leftDiv {
@@ -583,6 +586,7 @@ Code of scrolling
 
     }
 
+
 }
 
 @media screen and (max-width: 500px) {
@@ -591,7 +595,28 @@ Code of scrolling
 
         display:inline;
     }
+    .form_datos {
+        top: 10%;
+        left: 5%;
+        transform: translate(0, 0);
+        width: 90%;
+        max-width: none;
+        padding: 15px;
+    }
 
+    .close-btn {
+        top: 5px;
+        right: 5px;
+        font-size: 18px;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    input, button {
+        font-size: 1em;
+    }
 
 }
 @media screen and (max-width: 300px) {
@@ -600,5 +625,120 @@ Code of scrolling
         width: 150px;
 
     }
+    
+}
+/*
+Mensaje con exito
+*/
 
+/* General styles for the response message */
+#response-message {
+    position: fixed; /* Posición fija para que se mantenga en la misma posición al hacer scroll */
+    top: 350px; /* Espacio desde la parte superior */
+    left: 50%; /* Centrado horizontalmente */
+    transform: translateX(-50%); /* Ajusta para el centrado exacto */
+    padding: 15px;
+    margin: 0;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    z-index: 1000; /* Asegura que esté encima de otros elementos */
+    width: 90%; /* Ancho del mensaje, ajusta según el diseño */
+    max-width: 600px; /* Máximo ancho para mantenerlo legible */
+}
+
+/* Success message styles */
+.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+/* Error message styles */
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Hidden class to initially hide the message */
+.hidden {
+    display: none;
+}
+
+
+.visible {
+    display: block;
+}
+/* Formulario de datos*/
+
+.form_datos {
+    position: fixed; /* Posición fija para que se mantenga en la misma posición al hacer scroll */
+    top: 100px; /* Espacio desde la parte superior */
+    left: 50%; /* Centrado horizontalmente */
+    transform: translateX(-50%); /* Ajusta para el centrado exacto */
+    padding: 15px;
+    margin: 0;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    z-index: 1000; /* Asegura que esté encima de otros elementos */
+    width: 90%; /* Ancho del mensaje, ajusta según el diseño */
+    max-width: 600px; /* Máximo ancho para mantenerlo legible */
+    background-color: #EBF1F0;
+    
+    text-align: center;
+    box-shadow: 0px 20px 20px rgba(0, 0, 0.5, 0.5);
+
+}
+
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 60%;
+    left: 50%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    width: 80%;
+    left: 50%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.close-btn:hover {
+    color: #000;
 }
